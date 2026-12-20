@@ -75,6 +75,19 @@
 
 <br />
 
+## 🚀 Featured Projects
+
+| Category | Project | Stack |
+|---|---|---|
+| Flagship Web | [`website-porto2`](https://github.com/ArkanFzi/website-porto2) | Next.js, Go, TypeScript, Docker |
+| Productivity | [`Pickertime`](https://github.com/ArkanFzi/Pickertime) | TypeScript, Gemini AI |
+| Linux Desktop UI | [`ferrari-ubuntu`](https://github.com/ArkanFzi/ferrari-ubuntu) | GNOME Shell 46, GJS, GTK/CSS |
+| DevTools / AI | [`graphify-devkit`](https://github.com/ArkanFzi/graphify-devkit) | Python, AST Knowledge Graphs |
+| Study Suite | [`utbk-prep-suite`](https://github.com/ArkanFzi/utbk-prep-suite) | Python, React PWA, GNOME Indicator |
+| Mobile / Finance | [`Artha`](https://github.com/ArkanFzi/Artha) | TypeScript |
+
+<br />
+
 ## 📊 GitHub Analytics
 
 <div align="center">
